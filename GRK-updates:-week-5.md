@@ -1,3 +1,8 @@
+**20240103: GRK: Updated the weight of horizontal strokes in: Xi**
+
+First change is to make everything the same as latin "E", to follow what I did in Delta, Sigma and Omega.
+Second is to decide how "Xi" behaves in XOPC and YOPQ. I'm trying something different, to have it intact in XOPQ and to have all horizontals change on YOPQ. Same behaviour as Latin "E", "L" etc. Then again Q has the same logic, that at the moment I don't get :) 
+
 **20240103: LAT: XOUC measurement fixed and ink traps in "E"**
 
 Manages to create an issue #15, apologies
